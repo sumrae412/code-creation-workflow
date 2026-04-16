@@ -1,0 +1,16 @@
+{
+  "name": "code-creation-workflow",
+  "description": "Agentic code creation workflow with parallel exploration, architecture, TDD, and review phases",
+  "owner": {
+    "name": "Summer Rae",
+    "email": "summer@anthropic.com"
+  },
+  "plugins": [
+    {
+      "name": "code-creation-workflow",
+      "description": "Multi-phase feature development workflow with parallel subagents, TDD, and automated review",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}

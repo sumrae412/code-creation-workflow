@@ -1,0 +1,11 @@
+{
+  "name": "code-creation-workflow",
+  "description": "Agentic multi-phase workflow for building features. Uses parallel subagents for exploration and architecture, TDD for implementation, and parallel reviewers for quality. Requires peer plugins: superpowers (writing-plans, TDD, verification) and feature-dev (code-explorer, code-architect, code-reviewer agents).",
+  "version": "1.0.0",
+  "category": "development",
+  "author": {
+    "name": "Summer Rae",
+    "email": "summer@anthropic.com"
+  },
+  "homepage": "https://github.com/summerrae/code-creation-workflow"
+}
