@@ -102,8 +102,13 @@ Task tool:
     > [keep concise: 1-10 lines per proposal]
 
     If no updates are needed for a domain, say so explicitly.
-    End with: "## Summary: N proposals across M targets"
+End with: "## Summary: N proposals across M targets"
 ```
+
+**Codex fallback:** If the Task/background-agent tool is unavailable, run the
+same analysis inline. Compile the session context, inspect recent commits and
+diffs, read relevant skills, and present proposals without editing. Preserve
+the Step 4 approval gate before applying any changes.
 
 ### Step 3: Present Results
 
